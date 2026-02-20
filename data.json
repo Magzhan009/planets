@@ -1,0 +1,74 @@
+[
+  {
+    "name": "MERCURY",
+    "description": "Mercury is the smallest planet in the Solar System and the closest to the Sun. Its orbit around the Sun takes 87.97 Earth days, the shortest of all the Sun's planets.",
+    "rotation": "58.6 DAYS",
+    "revolution": "87.97 DAYS",
+    "radius": "2,440 KM",
+    "temp": "430°C",
+    "color": "#419EBB"
+  },
+  {
+    "name": "VENUS",
+    "description": "Venus is the second planet from the Sun. It is the hottest planet in our solar system, even though Mercury is closer to the Sun. Venus has a thick, toxic atmosphere.",
+    "rotation": "243 DAYS",
+    "revolution": "224.7 DAYS",
+    "radius": "6,052 KM",
+    "temp": "471°C",
+    "color": "#EDA249"
+  },
+  {
+    "name": "EARTH",
+    "description": "Third planet from the Sun and the only known planet to harbor life. About 29.2% of Earth's surface is land consisting of continents and islands. 70.8% is covered with water.",
+    "rotation": "0.99 DAYS",
+    "revolution": "365.26 DAYS",
+    "radius": "6,371 KM",
+    "temp": "16°C",
+    "color": "#6D2ED5"
+  },
+  {
+    "name": "MARS",
+    "description": "Mars is the fourth planet from the Sun and the second-smallest planet in the Solar System, being larger than only Mercury. Mars is often referred to as the 'Red Planet'.",
+    "rotation": "1.03 DAYS",
+    "revolution": "1.88 YEARS",
+    "radius": "3,389 KM",
+    "temp": "-28°C",
+    "color": "#D14C32"
+  },
+  {
+    "name": "JUPITER",
+    "description": "Jupiter is the fifth planet from the Sun and the largest in the Solar System. It is a gas giant with a mass two and a half times that of all the other planets in the Solar System combined.",
+    "rotation": "9.93 HOURS",
+    "revolution": "11.86 YEARS",
+    "radius": "69,911 KM",
+    "temp": "-108°C",
+    "color": "#D83A34"
+  },
+  {
+    "name": "SATURN",
+    "description": "Saturn is the sixth planet from the Sun and the second-largest in the Solar System, after Jupiter. It is a gas giant with an average radius of about nine and a half times that of Earth.",
+    "rotation": "10.8 HOURS",
+    "revolution": "29.46 YEARS",
+    "radius": "58,232 KM",
+    "temp": "-138°C",
+    "color": "#CD5120"
+  },
+  {
+    "name": "URANUS",
+    "description": "Uranus is the seventh planet from the Sun. Its name is a reference to the Greek god of the sky, Uranus, who, according to Greek mythology, was the great-grandfather of Ares.",
+    "rotation": "17.2 HOURS",
+    "revolution": "84 YEARS",
+    "radius": "25,362 KM",
+    "temp": "-195°C",
+    "color": "#1EC2A4"
+  },
+  {
+    "name": "NEPTUNE",
+    "description": "Neptune is the eighth and farthest-known Solar planet from the Sun. In the Solar System, it is the fourth-largest planet by diameter, the third-most-massive planet, and the densest giant planet.",
+    "rotation": "16.1 HOURS",
+    "revolution": "164.79 YEARS",
+    "radius": "24,622 KM",
+    "temp": "-201°C",
+    "color": "#2D68F0"
+  }
+]

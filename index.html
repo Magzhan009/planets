@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Planets Fact Site</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background-color: rgb(0, 0, 24);
+        color: white;
+        min-height: 100vh;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 40px;
+        border-bottom: 1px solid gray;
+      }
+      .logo {
+        font-size: 28px;
+        font-weight: bold;
+      }
+      nav ul {
+        display: flex;
+        list-style: none;
+        gap: 30px;
+      }
+      nav ul li {
+        font-weight: bold;
+        cursor: pointer;
+      }
+      nav ul li:hover {
+        opacity: 1;
+        color: blueviolet;
+      }
+      .container {
+        max-width: 1100px;
+        margin: 80px auto;
+        display: flex;
+        flex-direction: column;
+        gap: 80px;
+      }
+      .content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .info {
+        max-width: 350px;
+      }
+      #planet-name {
+        font-size: 80px;
+        margin-bottom: 25px;
+      }
+      #planet-desc {
+        font-size: 20px;
+        margin-bottom: 32px;
+        opacity: 0.8;
+      }
+      .source {
+        color: white;
+        font-weight: bold;
+      }
+      .source a {
+        color: white;
+        font-weight: bold;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+      }
+      .stat-box {
+        border: 1px solid gray;
+        padding: 20px 25px;
+      }
+      .stat-box span {
+        font-size: 18px;
+        opacity: 0.5;
+      }
+      .stat-box h2 {
+        font-size: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">THE PLANETS</div>
+      <nav>
+        <ul id="menu">
+          <li data-name="MERCURY">MERCURY</li>
+          <li data-name="VENUS">VENUS</li>
+          <li data-name="EARTH">EARTH</li>
+          <li data-name="MARS">MARS</li>
+          <li data-name="JUPITER">JUPITER</li>
+          <li data-name="SATURN">SATURN</li>
+          <li data-name="URANUS">URANUS</li>
+          <li data-name="NEPTUNE">NEPTUNE</li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="content">
+        <div class="info">
+          <h1 id="planet-name">EARTH</h1>
+          <p id="planet-desc">
+            Third planet from the Sun and the only known planet to harbor
+            life...
+          </p>
+          <div class="source">Source: <a href="#">Wikipedia</a></div>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat-box">
+          <span>ROTATION TIME</span>
+          <h2 id="rotation">0.99 DAYS</h2>
+        </div>
+        <div class="stat-box">
+          <span>REVOLUTION TIME</span>
+          <h2 id="revolution">365.26 DAYS</h2>
+        </div>
+        <div class="stat-box">
+          <span>RADIUS</span>
+          <h2 id="radius">6,371 KM</h2>
+        </div>
+        <div class="stat-box">
+          <span>AVERAGE TEMP.</span>
+          <h2 id="temp">16°C</h2>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const menuItems = document.querySelectorAll("#menu li");
+
+      async function updatePlanet(planetName) {
+        try {
+          const response = await fetch("data.json");
+          const data = await response.json();
+
+          const planet = data.find((p) => p.name === planetName);
+          if (planet) {
+            document.getElementById("planet-name").innerText = planet.name;
+            document.getElementById("planet-desc").innerText =
+              planet.description;
+            document.getElementById("rotation").innerText = planet.rotation;
+            document.getElementById("revalution").innerText = planet.revalution;
+            document.getElementById("radius").innerText = planet.radius;
+            document.getElementById("temp").innerText = planet.temp;
+          }
+        } catch (error) {
+          cansole.error("It's not working:", error);
+        }
+      }
+      menuItems.forEach((item) => {
+        item.addEventListener("click", () => {
+          const name = item.getAttribute("data-name");
+          updatePlanet(name);
+        });
+      });
+    </script>
+  </body>
+</html>
